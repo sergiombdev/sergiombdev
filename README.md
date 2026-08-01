@@ -12,7 +12,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 BSc. in Systems Engineering — Universidad Mayor Real y Pontificia de San Francisco Xavier de Chuquisaca
-- 👨🏻‍💻 Fullstack Software Engineer & Tech Lead. Passionate about TypeScript, Node.js, NestJS, and React
+- 👨🏻‍💻 Fullstack Software Engineer, Software Architect, Tech Lead & Founder. Passionate about TypeScript, Node.js, NestJS, and React
 - 🏗️ Designing scalable microservices architecture and robust GraphQL/REST APIs
 - ☁️ Cloud deployments, Docker, and CI/CD pipelines
 - 🤖 Building AI-powered solutions and automation (n8n, Groq)
